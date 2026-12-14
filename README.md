@@ -7,7 +7,7 @@ on Earth and it builds the terrain, coastline, roads, towns, forests and airbase
 **Easiest install: the Nuclear Option Mod Manager (NOMM).** Tick NOCustomMaps and the map. Manual install: unzip the
 map's `.nomapz` into `BepInEx/plugins/NOCustomMaps/maps/` (NOCustomMaps 1.4.2 or newer).
 
-**Missions:** each map has four (free flight, a strike, a main battle, PvP escalation). Subscribe to them on the
+**Missions:** each map has four (free flight, a strike, a main battle, PvP escalation); Nevada Test Ranges has fifteen ([Steam Workshop collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3855994474)). Subscribe to them on the
 Steam Workshop (each map's release links them), or download the map's
 `<map>-missions.zip` from its release and unzip it into `%USERPROFILE%\AppData\LocalLow\Shockfront\NuclearOption\Missions\`.
 
@@ -18,6 +18,7 @@ Steam Workshop (each map's release links them), or download the map's
 | Falkland Islands | `falklands-v0.1.0` | `falklands.zip` | 0.53 GB | `falklands-missions.zip` | `cm.falklands.ad716ba9` |
 | Strait of Hormuz | `hormuz-v0.1.0` | `hormuz.zip` | 1.05 GB | `hormuz-missions.zip` | `cm.hormuz.2aea5ea8` |
 | Lofoten and Narvik | `lofoten-v0.1.0` | `lofoten.zip` | 1.29 GB | `lofoten-missions.zip` | `cm.lofoten.07bb8877` |
+| **Nevada Test Ranges** (new) | `nevada-test-ranges-v1.0.0` | `nevada-test-ranges.zip` | 1.08 GB | `nevada-test-ranges-missions.zip` (15 missions) | `cm.nevada-test-ranges.c4461658` |
 
 The host and every player need the same version of a map.
 
