@@ -4,6 +4,11 @@ Map files for the Open Skies series of real-world maps for Nuclear Option. Every
 **[Open Skies](https://github.com/metasprojects/open-skies)**, our free, open-source (MIT) map maker: pick a place
 on Earth and it builds the terrain, coastline, roads, towns, forests and airbases from open data. Make your own.
 
+<!-- nevada-map:start -->
+**New: Nevada Test Ranges.** It isn't in the Mod Manager yet, so [download the map here](https://github.com/metasprojects/open-skies-releases/releases/download/nevada-test-ranges-v1.0.0/nevada-test-ranges.zip) (1.08 GB) and
+put the `.nomapz` from the zip in `BepInEx/plugins/NOCustomMaps/maps/`. Then subscribe to its [missions on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855994474).
+<!-- nevada-map:end -->
+
 **Easiest install: the Nuclear Option Mod Manager (NOMM).** Tick NOCustomMaps and the map. Manual install: unzip the
 map's `.nomapz` into `BepInEx/plugins/NOCustomMaps/maps/` (NOCustomMaps 1.4.2 or newer).
 
@@ -18,7 +23,7 @@ Steam Workshop (each map's release links them), or download the map's
 | Falkland Islands | `falklands-v0.1.0` | `falklands.zip` | 0.53 GB | `falklands-missions.zip` | `cm.falklands.ad716ba9` |
 | Strait of Hormuz | `hormuz-v0.1.0` | `hormuz.zip` | 1.05 GB | `hormuz-missions.zip` | `cm.hormuz.2aea5ea8` |
 | Lofoten and Narvik | `lofoten-v0.1.0` | `lofoten.zip` | 1.29 GB | `lofoten-missions.zip` | `cm.lofoten.07bb8877` |
-| **Nevada Test Ranges** (new) | `nevada-test-ranges-v1.0.0` | `nevada-test-ranges.zip` | 1.08 GB | `nevada-test-ranges-missions.zip` (15 missions) | `cm.nevada-test-ranges.c4461658` |
+| **Nevada Test Ranges** (new) | `nevada-test-ranges-v1.0.0` | [`nevada-test-ranges.zip`](https://github.com/metasprojects/open-skies-releases/releases/download/nevada-test-ranges-v1.0.0/nevada-test-ranges.zip) | 1.08 GB | `nevada-test-ranges-missions.zip` (15 missions) | `cm.nevada-test-ranges.c4461658` |
 
 The host and every player need the same version of a map.
 
