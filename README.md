@@ -5,8 +5,8 @@ Map files for the Open Skies series of real-world maps for Nuclear Option. Every
 on Earth and it builds the terrain, coastline, roads, towns, forests and airbases from open data. Make your own.
 
 <!-- nevada-map:start -->
-**New: Nevada Test Ranges.** It isn't in the Mod Manager yet, so [download the map here](https://github.com/metasprojects/open-skies-releases/releases/download/nevada-test-ranges-v1.0.0/nevada-test-ranges.zip) (1.08 GB) and
-put the `.nomapz` from the zip in `BepInEx/plugins/NOCustomMaps/maps/`. Then subscribe to its [missions on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855994474).
+**New: Nevada Test Ranges** is in the Mod Manager: tick it there, or [download the map directly](https://github.com/metasprojects/open-skies-releases/releases/download/nevada-test-ranges-v1.0.0/nevada-test-ranges.zip) (1.08 GB).
+Then subscribe to its [missions on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855994474).
 <!-- nevada-map:end -->
 
 **Easiest install: the Nuclear Option Mod Manager (NOMM).** Tick NOCustomMaps and the map. Manual install: unzip the
