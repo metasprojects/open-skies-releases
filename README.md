@@ -9,8 +9,14 @@ on Earth and it builds the terrain, coastline, roads, towns, forests and airbase
 Then subscribe to its [missions on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855994474).
 <!-- nevada-map:end -->
 
+**Nuclear Option 0.35:** every map here works on game 0.35 with **NOCustomMaps 1.5.0**. NOCustomMaps 1.4.2 and older
+load no custom maps on 0.35. Get [NOCustomMaps 1.5.0](https://github.com/metasprojects/NOCustomMaps/releases/tag/v1.5.0-meta.1)
+(put `NOCustomMaps.dll` in `BepInEx/plugins/NOCustomMaps/`, replacing the old one), or press Install mods in the
+[Open Skies app](https://github.com/metasprojects/open-skies) 0.2.1, which updates it for you. The maps themselves
+are unchanged: no new download.
+
 **Easiest install: the Nuclear Option Mod Manager (NOMM).** Tick NOCustomMaps and the map. Manual install: unzip the
-map's `.nomapz` into `BepInEx/plugins/NOCustomMaps/maps/` (NOCustomMaps 1.4.2 or newer).
+map's `.nomapz` into `BepInEx/plugins/NOCustomMaps/maps/` (NOCustomMaps 1.5.0 or newer on game 0.35).
 
 **Missions:** each map has four (free flight, a strike, a main battle, PvP escalation); Nevada Test Ranges has fifteen ([Steam Workshop collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3855994474)). Subscribe to them on the
 Steam Workshop (each map's release links them), or download the map's
@@ -32,8 +38,9 @@ The host and every player need the same version of a map.
   memory or time on large downloads ([NOMM issue #48](https://github.com/Combat787/NOMM/issues/48)). Download the
   map's zip from its release in your browser instead, and unzip the `.nomapz` into
   `BepInEx/plugins/NOCustomMaps/maps/` in your Nuclear Option folder. Keep NOCustomMaps installed through NOMM.
-- **The game says the map is not installed.** You need NOCustomMaps 1.4.2 or newer (older versions don't see
-  `.nomapz` files) and the map itself: subscribing to a Workshop mission doesn't download its map.
+- **The game says the map is not installed.** On game 0.35 you need NOCustomMaps 1.5.0 or newer (1.4.2 loads no maps
+  on 0.35, and versions before 1.4.2 don't see `.nomapz` files) and the map itself: subscribing to a Workshop
+  mission doesn't download its map.
 - **Check that it loaded.** Start the game once, then open `BepInEx/LogOutput.log`. It should have a line like
   `korea.nomapz -> cm.korea.ba8a8f17`. No line means NOCustomMaps didn't find the map. No `BepInEx` folder at all
   means BepInEx isn't installed (NOMM installs it).
