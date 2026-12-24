@@ -9,10 +9,10 @@ on Earth and it builds the terrain, coastline, roads, towns, forests and airbase
 Then subscribe to its [missions on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855994474).
 <!-- nevada-map:end -->
 
-**Nuclear Option 0.35:** every map here works on game 0.35 with **NOCustomMaps 1.5.0**. NOCustomMaps 1.4.2 and older
-load no custom maps on 0.35. Get [NOCustomMaps 1.5.0](https://github.com/metasprojects/NOCustomMaps/releases/tag/v1.5.0-meta.1)
+**Nuclear Option 0.35:** every map here works on game 0.35 with **NOCustomMaps 1.5.0 or newer** (1.5.1 is the latest). NOCustomMaps 1.4.2 and older
+load no custom maps on 0.35. Get [NOCustomMaps 1.5.1](https://github.com/metasprojects/NOCustomMaps/releases/tag/v1.5.1-meta.1)
 (put `NOCustomMaps.dll` in `BepInEx/plugins/NOCustomMaps/`, replacing the old one), or press Install mods in the
-[Open Skies app](https://github.com/metasprojects/open-skies) 0.2.1, which updates it for you. The maps themselves
+[Open Skies app](https://github.com/metasprojects/open-skies) 0.2.2, which updates it for you. The maps themselves
 are unchanged: no new download.
 
 **Easiest install: the Nuclear Option Mod Manager (NOMM).** Tick NOCustomMaps and the map. Manual install: unzip the
